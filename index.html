@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' blob:; connect-src 'self' https://generativelanguage.googleapis.com; img-src 'self' blob: data:; media-src 'self' blob:; style-src 'self' 'unsafe-inline'; worker-src 'self' blob:; form-action 'none'; base-uri 'none'">
+<title>Story Shorts</title>
+<link rel="icon" href="icon.svg"><link rel="stylesheet" href="gate.css">
+</head>
+<body class="gate">
+<form id="gate">
+  <img src="icon.svg" alt="" width="72" height="72">
+  <h1>Story Shorts</h1>
+  <p>Turns a story into a short video. You need the password from the person who sent you here.</p>
+  <label for="password">Password</label>
+  <input id="password" type="password" autocomplete="current-password" autofocus>
+  <label class="keep"><input id="keep" type="checkbox">Remember on this device</label>
+  <button id="open">Open</button>
+  <p id="says" role="alert"></p>
+</form>
+<script type="module" src="gate.js"></script>
+</body>
+</html>
